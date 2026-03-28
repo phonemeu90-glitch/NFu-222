@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NFU Relay</string>
+    <string name="nfc_service_description">NFU NFC Relay Service</string>
+    <string name="nfc_aid_description">NFU Relay Payment</string>
+
+    <!-- Login Screen -->
+    <string name="login_title">NFU Relay</string>
+    <string name="login_subtitle">NFC Payment Relay</string>
+    <string name="login_uuid_label">Device UUID</string>
+    <string name="login_uuid_hint">Enter your device ID</string>
+    <string name="login_server_label">Server Address</string>
+    <string name="login_server_hint">https://server.com</string>
+    <string name="login_button">Login</string>
+    <string name="login_error">Login failed</string>
+    <string name="login_loading">Logging in...</string>
+
+    <!-- Dashboard Screen -->
+    <string name="dashboard_title">Dashboard</string>
+    <string name="dashboard_status">Status</string>
+    <string name="dashboard_connected">Connected</string>
+    <string name="dashboard_disconnected">Disconnected</string>
+    <string name="dashboard_rooms">Available Rooms</string>
+    <string name="dashboard_create_room">Create Room</string>
+    <string name="dashboard_join_room">Join Room</string>
+    <string name="dashboard_transactions">Recent Transactions</string>
+
+    <!-- Relay Screen -->
+    <string name="relay_title">NFC Relay</string>
+    <string name="relay_hce_status">HCE Status</string>
+    <string name="relay_hce_active">HCE Active</string>
+    <string name="relay_hce_inactive">HCE Inactive</string>
+    <string name="relay_room_id">Room ID</string>
+    <string name="relay_apdu_log">APDU Log</string>
+    <string name="relay_clear_log">Clear Log</string>
+    <string name="relay_connect">Connect</string>
+    <string name="relay_disconnect">Disconnect</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_server">Server Settings</string>
+    <string name="settings_nfc">NFC Settings</string>
+    <string name="settings_about">About</string>
+    <string name="settings_version">Version 1.0.0</string>
+
+    <!-- Common -->
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="error">Error</string>
+    <string name="success">Success</string>
+    <string name="loading">Loading...</string>
+</resources>
